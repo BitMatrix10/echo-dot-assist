@@ -23,7 +23,7 @@ stays conflict-free; the workspace "CLAUDE.md present" flag for this repo is kno
 - Christoph bought several Echo Dot 3 (D9N29T). Two are at home now, more are coming.
 - Hard warning from upstream (issue #112): unlock can brick Echos that were updated recently. Check each unit's
   firmware/state BEFORE unlocking; never let an Echo online with Amazon (auto-update closes the hole).
-- Host: Windows 11 PC; WSL2 distro `Ubuntu-build` exists (Linux needed for kamakiri/udev/NDK; USB passthrough via usbipd).
+- Host: Jarvis (Linux server, SSH) for unlock, build, flashing; Echo plugged into Jarvis via USB. WSL on the Windows PC was ruled out. Check on Jarvis: free USB-A port, adb, udev rule (scripts/51-echo-unlock.rules), disk for NDK + firmware.
 - Needs hardware: USB cable (USB-A plug, white/green/black wires) on pads TM3 (GND), TM4 (D-), TM5 (D+), or printed pogo jig.
 
 <!-- workspace-sync:begin v2 -->
