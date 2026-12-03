@@ -36,4 +36,6 @@ work in bash and PowerShell, from the main checkout or from any git worktree any
   `python "$(git rev-parse --path-format=absolute --git-common-dir)/../../workspace-sync/tools/handoff.py" new --repo auto --title "..." --body "<sections>" --commit-push`
   Then tell Christoph the same three points in chat.
 - **Open point for Christoph:** `python "$(git rev-parse --path-format=absolute --git-common-dir)/../../workspace-sync/tools/lotse.py" add --repo auto --title "..." --step "..."`
+- **Where things live (other repos, new topics):** table `## Where things live` in `workspace-sync/REPOS.md`
+  (next to this repo's main checkout). Use it instead of searching the workspace.
 <!-- workspace-sync:end -->
