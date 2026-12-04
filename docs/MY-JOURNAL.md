@@ -13,3 +13,10 @@ Chronologisch, was wir gemacht und gelernt haben. Neueste unten.
 - Jarvis: Workspace-Sync hat Repos geklont, Platte (nur 57,6 GB NVMe) lief voll. Aufgeraeumt: apt-Cache, alte Snap-Revisionen, pip/uv-Cache, upgrade-backups (Hermes-Backup vom 2.10.; aktuelles liegt auf Unraid), frischer Klon bmw-ecode-quiz. Frei: 1,3 GB -> 9,8 GB. Journal blieb gross (vacuum gab 0 B frei).
 - Lehre: Auf Jarvis vor dem Sync Platz pruefen; echo-dot-assist braucht dort ca. 5-8 GB (NDK, Firmware, Build). Offen: git-lfs auf Jarvis installieren (LFS MISSING).
 - Dateien kamakiri-donut-v1.1.0.zip und boot-root.zip (Hash passt zu #112) auf Jarvis in ~/echo-dot-assist/firmware/donut/ (git-ignoriert). Jarvis vorbereitet: adb, fastboot, git-lfs, udev (plugdev).
+
+## 2026-12-04
+- Verkabelung: schwarz TM3, weiss TM4 (D-), gruen TM5 (D+), rot offen. Vertauscht meldet der PC "low-speed / unable to enumerate"; richtig: 0e8d:2000 MT65xx Preloader.
+- Dell sah ohne Netzteil nichts (USB liefert keinen Strom). Test und Unlock liefen auf Jarvis.
+- Unlock von Hand nach XDA-Thread: `sudo ./bootrom-step.sh` (Action-Taste beim Netzteil-Einstecken, "short"-Meldung: nichts angebracht, Enter), `sudo ./fastboot-step.sh`, TWRP 3.7.0.
+- Firmware 6574.1 (sha256 passt zur README) zweimal geflasht: Slot B, dann A. Nicht von Hand den Slot wechseln.
+- boot-root von Hand nach Thread: `adb shell id -u` = 0, donut_puffin. Noch kein WLAN, noch kein hassmic.
