@@ -20,3 +20,7 @@ Chronologisch, was wir gemacht und gelernt haben. Neueste unten.
 - Unlock von Hand nach XDA-Thread: `sudo ./bootrom-step.sh` (Action-Taste beim Netzteil-Einstecken, "short"-Meldung: nichts angebracht, Enter), `sudo ./fastboot-step.sh`, TWRP 3.7.0.
 - Firmware 6574.1 (sha256 passt zur README) zweimal geflasht: Slot B, dann A. Nicht von Hand den Slot wechseln.
 - boot-root von Hand nach Thread: `adb shell id -u` = 0, donut_puffin. Noch kein WLAN, noch kein hassmic.
+
+## 2026-12-05
+- Setup mit `PREBUILT=1 scripts/setup.sh donut` auf dem Linux-Host durchgelaufen (rooted: Unlock/Flash uebersprungen), kein NDK noetig.
+- In Home Assistant als ESPHome-Geraet entdeckt und hinzugefuegt. Offen: STT/TTS, Wake-Word.
