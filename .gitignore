@@ -23,3 +23,5 @@ __pycache__/
 *.pyc
 /kiosk-satellite-*.apk
 private/
+# an Echo's registration data (holds Amazon session tokens)
+map.db*
