@@ -1,12 +1,13 @@
 # NEXT (Stand 2026-12-05)
 
 ## Do this now
-Sprachpipeline in Home Assistant: STT und TTS fehlen (Pipeline "Home Assistant" ist nur Englisch, ohne beides).
+Echo entstummen (Mikrofontaste, in HA steht `mute` auf an) und mit echter Stimme testen: "Alexa, was steht heute an".
 
 ## Next steps
 - [x] Satellit installiert (`scripts/setup.sh donut`, PREBUILT=1), in HA per ESPHome hinzugefuegt
-- [ ] STT/TTS waehlen, deutsche Assist-Pipeline anlegen, Wake-Word "Alexa" am Geraet setzen, testen
-- [ ] Danach optional Jarvis (jarvis-voice/docs/ECHO.md, Installationstag ab Schritt 4)
+- [x] Deutsche Assist-Pipeline "Alexa kurz" (STT jarvis-stt, TTS Piper `de_DE-thorsten-medium`), Wake-Word "Alexa"; per API getestet (2026-12-24)
+- [x] Jarvis als zweites Wake-Word "Echo" (jarvis-voice/docs/ECHO.md)
+- [ ] [physical] Test mit echtem Mikrofon
 
 ## Open questions
 - Gibt es fuer den Commit des Forks einen fertigen CI-Build (PREBUILT=1)? Sonst NDK noetig, Jarvis hat nur 1,4 GB frei.
